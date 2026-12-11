@@ -1,13 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CTFROOT</title>
-<meta name="description" content="CTFROOT personal links and active project.">
+<title>CTFROOT | Kişisel Web Sitesi</title>
+<meta name="description" content="CTFROOT: sosyal medya hesapları, GitHub depoları ve üzerinde çalıştığım aktif projeler.">
 <meta name="theme-color" content="#0b0d0c">
 <meta property="og:title" content="CTFROOT">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://ctfroot.github.io/">
+<meta property="og:locale" content="tr_TR">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ctfroot.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d0c'/%3E%3Cpath d='M18 22l14 10-14 10' fill='none' stroke='%2335f58a' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M36 44h12' stroke='%2335f58a' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
 :root{--bg:#0b0d0c;--bg2:#121513;--line:#232a26;--text:#e6ece8;--mute:#93a099;--neon:#35f58a;--neon-d:rgba(53,245,138,.14);--mono:ui-monospace,"JetBrains Mono","Fira Code",Menlo,Consolas,monospace;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -34,9 +38,17 @@ h2{font:600 .95rem var(--mono);color:var(--mute);margin:36px 0 14px}
 .social{display:flex;flex-wrap:wrap;gap:14px;list-style:none;padding:0;margin:26px 0}
 .social a{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);transition:all .2s}
 .social a:hover{border-color:var(--neon);color:var(--neon);transform:translateY(-2px)}
+.repos{margin-top:30px}
+.repos summary{cursor:pointer;list-style:none}
+.repos summary::-webkit-details-marker{display:none}
+.repos summary::after{content:"+";margin-left:6px;color:var(--neon)}
+.repos[open] summary::after{content:"\2212"}
+.card.sub{display:flex;width:max-content;max-width:100%;margin-top:12px;font-size:1rem}
+.hint{color:var(--mute);font-size:.9rem;margin-top:10px}
 .foot{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:.9rem}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "CTFROOT", "alternateName": "ctfroot", "url": "https://ctfroot.github.io/", "inLanguage": "tr"}, {"@context": "https://schema.org", "@type": "Person", "name": "CTFROOT", "alternateName": "ctfroot", "url": "https://ctfroot.github.io/", "sameAs": ["https://github.com/ctfroot", "https://hackerone.com/ctfroot", "https://www.youtube.com/@ctfroot", "https://t.me/ctfrootme"]}]</script>
 </head>
 <body>
 <main>
@@ -50,10 +62,14 @@ h2{font:600 .95rem var(--mono);color:var(--mute);margin:36px 0 14px}
       <li><a href="https://www.youtube.com/@ctfroot" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24"><use href="#i-yt"/></svg>YouTube</a></li>
       <li><a href="https://t.me/ctfrootme" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24"><use href="#i-tg"/></svg>Telegram</a></li>
     </ul>
-    <h2>Active project</h2>
-    <a class="card" href="https://github.com/ctfroot/CTFROOT-Workspace/tree/main/SkyGame2D" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24"><use href="#i-github"/></svg><span>SkyGame2D</span></a>
-  </div>
-</section>
+    <details class="repos">
+      <summary class="card"><svg class="ic" viewBox="0 0 24 24"><use href="#i-github"/></svg><span>Depolar</span></summary>
+      <a class="card sub" href="https://github.com/ctfroot/SkyGame2D" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24"><use href="#i-github"/></svg><span>SkyGame2D</span></a>
+    </details>
+    <h2>Aktif Projeler</h2>
+    <a class="card" href="https://github.com/ctfroot/CTFROOT-Workspace" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24"><use href="#i-github"/></svg><span>Workspace</span></a>
+    <p class="hint">Çalışma alanı: üzerinde çalıştığım projeler</p>
+  </section>
 </main>
 <footer class="foot"><div class="wrap">&copy; <span id="year">2026</span> CTFROOT</div></footer>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
