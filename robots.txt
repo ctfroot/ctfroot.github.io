@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ctfroot.github.io/sitemap.xml
+
